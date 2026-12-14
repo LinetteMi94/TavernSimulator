@@ -528,10 +528,10 @@ public static class Game
     /// <summary>
     /// Запускает игровой процесс и управляет основным циклом игры.
     /// </summary>
-    public static void Start()
+    public static void Start(Player player)
     {
-        _tavern.CreateTavern();
-        Console.WriteLine("Добро пожаловать в таверну!");
+        _tavern = player.Tavern;
+        Console.WriteLine($"Добро пожаловать в таверну, {player.Login}!");
         Console.WriteLine("Нажмите любую клавишу для продолжения...");
         Console.ReadKey();
         while (_isRunning)

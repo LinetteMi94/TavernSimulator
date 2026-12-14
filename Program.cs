@@ -9,6 +9,7 @@ public class Program
     public static void Main()
     {
         Console.OutputEncoding = System.Text.Encoding.UTF8;
-        Game.Start();
+        Player player = PlayerService.CreateNewPlayer();
+        Game.Start(player);
     }
 }

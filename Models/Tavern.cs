@@ -8,6 +8,8 @@ namespace TavernSimulator.Models;
 /// </summary>
 public class Tavern
 {
+    public int Id { get; set; }
+    public int PlayerId { get; set; }
     public const string Name = "Гусь и пирог";
     public Dictionary<string, int> Products { get; set; } = new();
     public List<Dish>? AvailableDishes { get; set; }
