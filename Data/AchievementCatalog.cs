@@ -268,6 +268,36 @@ public static class AchievementCatalog
             RewardType = AchievementRewardType.Gold,
             RewardValue = 250,
             RequirementType = AchievementRequirementType.TavernLevel,
-            RequiredValue = 20 }
+            RequiredValue = 20 },
+        
+        new() {
+            Id = "gold_300",
+            Name = "Первые деньги",
+            Description = "Заработайте 300 золота.",
+            UnlockMessage = "🏆 Ваша таверна заработала первые крупные деньги. Похоже, дела идут на лад!",
+            RewardType = AchievementRewardType.Gold,
+            RewardValue = 25,
+            RequirementType = AchievementRequirementType.GoldEarned,
+            RequiredValue = 300 },
+
+        new() {
+            Id = "gold_600",
+            Name = "Место, где водится золото",
+            Description = "Заработайте 600 золота.",
+            UnlockMessage = "🏆 В вашей таверне явно кормятся не только крестьяне! Купцы тоже не обходят таверну стороной.",
+            RewardType = AchievementRewardType.Gold,
+            RewardValue = 50,
+            RequirementType = AchievementRequirementType.GoldEarned,
+            RequiredValue = 600 },
+
+        new() {
+            Id = "gold_1000",
+            Name = "Богатая таверна",
+            Description = "Заработайте 1000 золота.",
+            UnlockMessage = "🏆 Вашей таверне пора завести сейф! Так держать!",
+            RewardType = AchievementRewardType.Gold,
+            RewardValue = 100,
+            RequirementType = AchievementRequirementType.GoldEarned,
+            RequiredValue = 1000 }
         ];
 }
